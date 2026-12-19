@@ -1,0 +1,206 @@
+{
+  "8216": {
+    "blobs": {
+      "grid": {
+        "baseline_average_error": 0.10494935871720272,
+        "protected_average_error": 0.10494935871720272,
+        "tables_with_protection": 0,
+        "avg_exception_bytes": 0.0
+      },
+      "gravity": {
+        "baseline_average_error": 0.18235854873370008,
+        "protected_average_error": 0.18235854873370008,
+        "tables_with_protection": 0,
+        "avg_exception_bytes": 0.0
+      }
+    },
+    "dispersed": {
+      "grid": {
+        "baseline_average_error": 0.016826701521526894,
+        "protected_average_error": 0.01682670152152692,
+        "tables_with_protection": 0,
+        "avg_exception_bytes": 0.0
+      },
+      "gravity": {
+        "baseline_average_error": 0.2664490869402131,
+        "protected_average_error": 0.2664490869402131,
+        "tables_with_protection": 0,
+        "avg_exception_bytes": 0.0
+      }
+    },
+    "embedded": {
+      "grid": {
+        "baseline_average_error": 0.017677165829801382,
+        "protected_average_error": 0.017677165829801392,
+        "tables_with_protection": 0,
+        "avg_exception_bytes": 0.0,
+        "baseline_pocket_count_mae": 325.0395213739172,
+        "protected_pocket_count_mae": 325.03952137391724,
+        "baseline_pocket_sum_loss": 0.16507996905966407,
+        "protected_pocket_sum_loss": 0.16507996905966407,
+        "protected_rows_fraction": 0.0
+      },
+      "gravity": {
+        "baseline_average_error": 0.25409729157993677,
+        "protected_average_error": 0.25409729157993677,
+        "tables_with_protection": 0,
+        "avg_exception_bytes": 0.0,
+        "baseline_pocket_count_mae": 456.1666666666667,
+        "protected_pocket_count_mae": 456.1666666666667,
+        "baseline_pocket_sum_loss": 0.21951380633298842,
+        "protected_pocket_sum_loss": 0.21951380633298842,
+        "protected_rows_fraction": 0.0
+      }
+    },
+    "isolated_hot": {
+      "grid": {
+        "baseline_average_error": 0.03902286224316845,
+        "protected_average_error": 0.01949736585612196,
+        "tables_with_protection": 6,
+        "avg_exception_bytes": 166.66666666666666,
+        "baseline_pocket_count_mae": 304.1517704219134,
+        "protected_pocket_count_mae": 18.27372355699028,
+        "baseline_pocket_sum_loss": 0.3820057697416264,
+        "protected_pocket_sum_loss": 0.021854456506241172,
+        "protected_rows_fraction": 0.9852083333333334
+      },
+      "gravity": {
+        "baseline_average_error": 0.26318589519939645,
+        "protected_average_error": 0.2397588374246824,
+        "tables_with_protection": 6,
+        "avg_exception_bytes": 166.66666666666666,
+        "baseline_pocket_count_mae": 225.5,
+        "protected_pocket_count_mae": 96.8436016933402,
+        "baseline_pocket_sum_loss": 0.17320618849296346,
+        "protected_pocket_sum_loss": 0.04090147187714925,
+        "protected_rows_fraction": 0.9852083333333334
+      }
+    },
+    "isolated_quiet": {
+      "grid": {
+        "baseline_average_error": 0.024672656607713492,
+        "protected_average_error": 0.01767820551163985,
+        "tables_with_protection": 6,
+        "avg_exception_bytes": 166.66666666666666,
+        "baseline_pocket_count_mae": 304.1517704219134,
+        "protected_pocket_count_mae": 18.27372355699028,
+        "baseline_pocket_sum_loss": 0.37293526074137523,
+        "protected_pocket_sum_loss": 0.022552267368316583,
+        "protected_rows_fraction": 0.9852083333333334
+      },
+      "gravity": {
+        "baseline_average_error": 0.2610568709504881,
+        "protected_average_error": 0.2421357274283594,
+        "tables_with_protection": 6,
+        "avg_exception_bytes": 166.66666666666666,
+        "baseline_pocket_count_mae": 225.5,
+        "protected_pocket_count_mae": 96.8436016933402,
+        "baseline_pocket_sum_loss": 0.27314187924791816,
+        "protected_pocket_sum_loss": 0.11648991923782986,
+        "protected_rows_fraction": 0.9852083333333334
+      }
+    }
+  },
+  "32792": {
+    "blobs": {
+      "grid": {
+        "baseline_average_error": 0.027582530836415625,
+        "protected_average_error": 0.027582530836415615,
+        "tables_with_protection": 0,
+        "avg_exception_bytes": 0.0
+      },
+      "gravity": {
+        "baseline_average_error": 0.07679475998959374,
+        "protected_average_error": 0.07679475998959374,
+        "tables_with_protection": 0,
+        "avg_exception_bytes": 0.0
+      }
+    },
+    "dispersed": {
+      "grid": {
+        "baseline_average_error": 0.008053280334095178,
+        "protected_average_error": 0.008053280334095183,
+        "tables_with_protection": 0,
+        "avg_exception_bytes": 0.0
+      },
+      "gravity": {
+        "baseline_average_error": 0.11155175373262738,
+        "protected_average_error": 0.11155175373262738,
+        "tables_with_protection": 0,
+        "avg_exception_bytes": 0.0
+      }
+    },
+    "embedded": {
+      "grid": {
+        "baseline_average_error": 0.008328081774645493,
+        "protected_average_error": 0.008328081774645496,
+        "tables_with_protection": 0,
+        "avg_exception_bytes": 0.0,
+        "baseline_pocket_count_mae": 46.03155754904143,
+        "protected_pocket_count_mae": 46.03155754904128,
+        "baseline_pocket_sum_loss": 0.023305817027004,
+        "protected_pocket_sum_loss": 0.023305817027003916,
+        "protected_rows_fraction": 0.0
+      },
+      "gravity": {
+        "baseline_average_error": 0.09452875301578696,
+        "protected_average_error": 0.09452875301578696,
+        "tables_with_protection": 0,
+        "avg_exception_bytes": 0.0,
+        "baseline_pocket_count_mae": 98.16666666666667,
+        "protected_pocket_count_mae": 98.16666666666667,
+        "baseline_pocket_sum_loss": 0.0493765998628081,
+        "protected_pocket_sum_loss": 0.0493765998628081,
+        "protected_rows_fraction": 0.0
+      }
+    },
+    "isolated_hot": {
+      "grid": {
+        "baseline_average_error": 0.011436124195421796,
+        "protected_average_error": 0.010923880889096772,
+        "tables_with_protection": 6,
+        "avg_exception_bytes": 166.66666666666666,
+        "baseline_pocket_count_mae": 45.10755472614801,
+        "protected_pocket_count_mae": 15.162095441043903,
+        "baseline_pocket_sum_loss": 0.056535799500587625,
+        "protected_pocket_sum_loss": 0.01795511428010973,
+        "protected_rows_fraction": 0.9852083333333334
+      },
+      "gravity": {
+        "baseline_average_error": 0.09566043244806581,
+        "protected_average_error": 0.09822277523360852,
+        "tables_with_protection": 6,
+        "avg_exception_bytes": 166.66666666666666,
+        "baseline_pocket_count_mae": 41.5,
+        "protected_pocket_count_mae": 27.495953862195222,
+        "baseline_pocket_sum_loss": 0.03608894608739824,
+        "protected_pocket_sum_loss": 0.02636816602648609,
+        "protected_rows_fraction": 0.9852083333333334
+      }
+    },
+    "isolated_quiet": {
+      "grid": {
+        "baseline_average_error": 0.010068254208078033,
+        "protected_average_error": 0.009081391706531225,
+        "tables_with_protection": 6,
+        "avg_exception_bytes": 166.66666666666666,
+        "baseline_pocket_count_mae": 45.10755472614801,
+        "protected_pocket_count_mae": 15.162095441043903,
+        "baseline_pocket_sum_loss": 0.05561422076574029,
+        "protected_pocket_sum_loss": 0.018703494905872704,
+        "protected_rows_fraction": 0.9852083333333334
+      },
+      "gravity": {
+        "baseline_average_error": 0.09586177385352018,
+        "protected_average_error": 0.09843770207529784,
+        "tables_with_protection": 6,
+        "avg_exception_bytes": 166.66666666666666,
+        "baseline_pocket_count_mae": 41.5,
+        "protected_pocket_count_mae": 27.495953862195222,
+        "baseline_pocket_sum_loss": 0.04951835450656989,
+        "protected_pocket_sum_loss": 0.033646040558194,
+        "protected_rows_fraction": 0.9852083333333334
+      }
+    }
+  }
+}
