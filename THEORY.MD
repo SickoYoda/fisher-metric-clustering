@@ -1,39 +1,27 @@
-#### FILE C: `THEORY.md` (The Payload)
-*Name the file `THEORY.md`. This is where the SSITG math lives.*
+# What this prototype tests
 
-```markdown
-# Theoretical Foundations: Fisher-Entropic Dynamics
+**Implemented reference.** The clustering stage uses Euclidean distances in
+an isotropically normalized 2D chart. Neighborhood mass is a count of input
+samples including duplicates, and connectivity between core points defines a
+cluster. This is a density graph, not a Fisher metric. The radius heuristic
+does not prove that the inferred cluster count is correct.
 
-This document outlines the mathematical derivation used in the FMAC algorithm. It demonstrates how "Gravitational" dynamics emerge naturally from the minimization of information gradients in a stochastic system.
+**Independent experimental component.** Between two already associated
+particles, the optional relaxation uses a softened inverse-square acceleration
+proportional to the other particle's weight times displacement divided by
+`(distance² + softening²)^(3/2)`. These finite paired terms cancel in the
+weighted sum. A shared per-cluster step cap preserves that cancellation, and
+synchronous updates remove list-order dependence. This verification is about
+numerical behavior, not physical gravity. The known labels are held fixed so
+the experiment cannot announce that it discovered them.
 
-## 1. The Substrate
-We treat the dataset not as fixed points in Euclidean space, but as a discrete approximation of a statistical manifold.
-The geometry of this manifold is defined by the **Fisher Information Metric** ($G_{ij}$):
+**Unverified hypothesis.** The earlier project proposed that an information
+geometry might give a useful dynamical rule for separating data. To test that,
+specify a statistical family for the data, compute its Fisher metric, derive a
+discrete update, and compare clustering on held-out datasets with and without
+the proposed term. A demonstration must measure labels or another prespecified
+partition score, not just particles moving closer. No derivation here equates
+unsupervised learning with gravity.
 
-$$ G_{ij}(\theta) = \int p(x|\theta) \left( \frac{\partial \ln p(x|\theta)}{\partial \theta^i} \right) \left( \frac{\partial \ln p(x|\theta)}{\partial \theta^j} \right) dx $$
-
-In this context, the "distance" between data points is a measure of their informational distinguishability.
-
-## 2. The Optimization Principle (EPI)
-The system evolves to minimize the **Fisher Information** ($I$) subject to an Entropy constraint ($H$). This is known as the **Principle of Extreme Physical Information (EPI)**.
-
-The Lagrangian for the data flow is effectively:
-$$ \mathcal{L} = (\nabla \phi)^2 - \lambda \phi^2 $$
-
-Where $\phi$ is the probability amplitude of the data density. Minimizing this action yields a field equation that drives data points toward regions of high information density (Centroids).
-
-## 3. Emergent Dynamics
-When applied to a stochastic network, this minimization creates an effective force.
-If we define an "Information Potential" $\Phi$ proportional to the log-density of the data, the geodesic flow of a data point $x$ follows:
-
-$$ \frac{d^2 x}{dt^2} \propto - \nabla \Phi $$
-
-This recovers a Newtonian-like attraction ($1/r^2$) in high-density regions, explaining why the algorithm converges on centroids without external guidance.
-
-## 4. Renormalization Group (RG) Flow
-The "Merge" step in the algorithm corresponds to a **Kadanoff Spin Block** transformation.
-By iteratively merging points within a radius $R$, we perform a coarse-graining of the information field.
-This filters out high-entropy noise (variance) while preserving topological structure (clusters).
-
-## 5. Conclusion
-FMAC demonstrates that **Gravity** and **Unsupervised Learning** are isomorphic processes: both are the minimization of Information Gradients in a stochastic system.
+The [original proposal](https://github.com/SickoYoda/fisher-metric-clustering/blob/8c05cfc3fb42f6c57ea8c30a888c2e18a5205032/THEORY.MD)
+remains available at its frozen commit.
